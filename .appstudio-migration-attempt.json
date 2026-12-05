@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 2,
+  "attemptId": "ad9b21d0-31f5-48b0-9e0c-133e0d32c233",
+  "managedAppId": "2440be72-59d8-4ce6-905f-92dafecfc735",
+  "originalRuntimeId": "16f683ad-09b8-4632-b5fa-1ec768664210",
+  "initializationRemoteHead": "8cf279be08b66121a40ee39a51adb85f964f1695",
+  "environmentId": "36909b23-7cba-eb4b-87ed-43489d670c02",
+  "projectId": "33a08669-1656-49ac-9971-9688a803bb23",
+  "principalId": "5fbd102e-649b-42ad-9822-62128aa007fd",
+  "tenantId": "31e4c002-97c5-4284-a1f6-51cdd5e34f4c",
+  "cloud": "public",
+  "migratedAt": "2026-11-24T05:40:27.250Z",
+  "sourceAppName": "license-management",
+  "destinationDir": "/workspace/migrate-license-management-20261124-054002",
+  "appDisplayName": "License Management",
+  "shouldDeploy": true,
+  "phase": "migrated",
+  "buildStatus": "not-started"
+}
